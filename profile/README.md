@@ -2,6 +2,7 @@
   <img src="logo.png" alt="logo" width="300">
   
   ## qXParallel(formmally XParallel)
+  This Is a Skill Set For Stuff Like hacking and coding
   ## how to join
 
 to join the club and add skills to the set
